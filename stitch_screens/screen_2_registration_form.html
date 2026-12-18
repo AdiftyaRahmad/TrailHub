@@ -1,0 +1,130 @@
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={theme:{extend:{"colors":{"secondary-fixed-dim":"#bec9c4","on-primary-fixed-variant":"#1c4f3f","surface":"#f9f9ff","surface-container-lowest":"#ffffff","background":"#f9f9ff","on-tertiary-fixed":"#321200","error":"#ba1a1a","secondary":"#56615d","surface-tint":"#366756","secondary-fixed":"#dae5e0","on-secondary-container":"#5c6763","primary-fixed":"#b9eed7","on-secondary":"#ffffff","on-tertiary":"#ffffff","on-primary":"#ffffff","on-background":"#151c27","error-container":"#ffdad6","outline-variant":"#c0c9c3","on-tertiary-container":"#ff924a","tertiary-container":"#6d3000","inverse-on-surface":"#ebf1ff","primary-fixed-dim":"#9dd1bc","surface-container-low":"#f0f3ff","surface-container-highest":"#dce2f3","on-error-container":"#93000a","on-secondary-fixed-variant":"#3f4946","surface-variant":"#dce2f3","on-surface-variant":"#404944","inverse-surface":"#2a313d","on-surface":"#151c27","on-primary-container":"#85b9a4","tertiary-fixed-dim":"#ffb68b","surface-bright":"#f9f9ff","surface-container":"#e7eefe","on-error":"#ffffff","surface-dim":"#d3daea","primary-container":"#164a3a","surface-container-high":"#e2e8f8","inverse-primary":"#9dd1bc","on-tertiary-fixed-variant":"#753400","outline":"#707974","primary":"#003325","secondary-container":"#dae5e0","tertiary-fixed":"#ffdbc8","tertiary":"#4b1f00","on-primary-fixed":"#002117","on-secondary-fixed":"#141d1b"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"md":"16px","unit":"4px","margin-mobile":"16px","margin-desktop":"48px","xs":"4px","gutter":"24px","xxl":"80px","sm":"8px","lg":"24px","xl":"48px"},"fontFamily":{"body-lg":["Inter"],"headline-lg-mobile":["Inter"],"headline-lg":["Inter"],"display-lg":["Inter"],"label-md":["Inter"],"label-sm":["Inter"],"headline-md":["Inter"],"body-md":["Inter"]},"fontSize":{"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"headline-lg-mobile":["28px",{"lineHeight":"36px","fontWeight":"700"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.01em","fontWeight":"700"}],"display-lg":["48px",{"lineHeight":"56px","letterSpacing":"-0.02em","fontWeight":"700"}],"label-md":["14px",{"lineHeight":"20px","letterSpacing":"0.05em","fontWeight":"600"}],"label-sm":["12px",{"lineHeight":"16px","fontWeight":"500"}],"headline-md":["24px",{"lineHeight":"32px","fontWeight":"600"}],"body-md":["16px",{"lineHeight":"24px","fontWeight":"400"}]}}}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/></head><body class="bg-background font-body-md text-on-background"><header class="fixed top-0 w-full z-50 bg-surface-container-lowest/90 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 w-full px-margin-desktop flex items-center justify-between"><div class="flex items-center gap-xl"><span class="font-headline-lg text-headline-lg text-primary-container tracking-tight">TRAILHUB</span><nav class="hidden md:flex items-center gap-lg" data-active-classes="text-primary-container font-bold"><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary-container transition-colors" data-path="home" href="#">Home</a><a aria-current="page" class="transition-colors text-primary-container font-bold" data-path="events" href="#">Events</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary-container transition-colors" data-path="about" href="#">About</a></nav></div><div class="flex items-center gap-md"><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary-container" data-path="login" href="#">Login</a><a class="bg-primary-container text-on-primary font-label-md text-label-md px-lg py-sm rounded-full hover:shadow-lg transition-all" data-path="register" href="#">Register</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center ml-sm"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20"><div class="flex flex-col w-full">
+<div class="px-margin-desktop py-xl">
+<div class="max-w-3xl mx-auto">
+<!-- Stepper -->
+<div class="mb-xxl relative">
+<!-- Connecting Line -->
+<div class="absolute top-1/2 left-0 w-full h-[2px] bg-surface-container -translate-y-1/2 z-0"></div>
+<div class="absolute top-1/2 left-0 w-1/4 h-[2px] bg-primary-container -translate-y-1/2 z-0 transition-all duration-500 ease-in-out"></div>
+<div class="relative z-10 flex justify-between items-center w-full">
+<!-- Step 1: Active -->
+<div class="flex flex-col items-center gap-sm">
+<div class="w-10 h-10 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-label-md text-label-md shadow-md transition-transform hover:scale-110">1</div>
+<span class="font-label-sm text-label-sm text-on-background absolute -bottom-8 whitespace-nowrap">Data Peserta</span>
+</div>
+<!-- Step 2: Pending -->
+<div class="flex flex-col items-center gap-sm">
+<div class="w-10 h-10 rounded-full bg-surface-container text-on-surface-variant flex items-center justify-center font-label-md text-label-md transition-transform hover:scale-110">2</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant absolute -bottom-8 whitespace-nowrap">Kontak Darurat</span>
+</div>
+<!-- Step 3: Pending -->
+<div class="flex flex-col items-center gap-sm">
+<div class="w-10 h-10 rounded-full bg-surface-container text-on-surface-variant flex items-center justify-center font-label-md text-label-md transition-transform hover:scale-110">3</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant absolute -bottom-8 whitespace-nowrap">Review</span>
+</div>
+<!-- Step 4: Pending -->
+<div class="flex flex-col items-center gap-sm">
+<div class="w-10 h-10 rounded-full bg-surface-container text-on-surface-variant flex items-center justify-center font-label-md text-label-md transition-transform hover:scale-110">4</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant absolute -bottom-8 whitespace-nowrap">Pembayaran</span>
+</div>
+</div>
+</div>
+<!-- Main Form Area -->
+<div class="bg-surface-container-lowest rounded-xl shadow-[0px_4px_20px_rgba(13,43,36,0.05)] p-xl relative overflow-hidden">
+<!-- Decorative subtle accent -->
+<div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-primary-container via-primary-fixed to-surface-container-lowest"></div>
+<div class="mb-xl flex items-start justify-between">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-background mb-sm tracking-tight">Personal Information</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Please provide your accurate details as they will appear on your race bib and official results.</p>
+</div>
+<span class="material-symbols-outlined text-primary-fixed-dim text-[48px] opacity-50">badge</span>
+</div>
+<form class="flex flex-col gap-lg">
+<!-- Full Name -->
+<div class="flex flex-col gap-sm">
+<label class="font-label-md text-label-md text-on-background" for="fullName">Full Name (as per ID)</label>
+<input class="w-full bg-surface font-body-md text-body-md text-on-background px-md py-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-container focus:bg-surface-container-lowest transition-all placeholder:text-on-surface-variant/50 border border-outline-variant/30 hover:border-outline/50" id="fullName" placeholder="e.g. Jane Doe" type="text"/>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-lg">
+<!-- Birth Date -->
+<div class="flex flex-col gap-sm">
+<label class="font-label-md text-label-md text-on-background" for="birthDate">Date of Birth</label>
+<div class="relative">
+<input class="w-full bg-surface font-body-md text-body-md text-on-background px-md py-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-container focus:bg-surface-container-lowest transition-all border border-outline-variant/30 hover:border-outline/50 appearance-none" id="birthDate" type="date"/>
+<span class="material-symbols-outlined absolute right-md top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none">calendar_today</span>
+</div>
+</div>
+<!-- Gender -->
+<div class="flex flex-col gap-sm">
+<label class="font-label-md text-label-md text-on-background" for="gender">Gender</label>
+<div class="relative">
+<select class="w-full bg-surface font-body-md text-body-md text-on-background px-md py-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-container focus:bg-surface-container-lowest transition-all border border-outline-variant/30 hover:border-outline/50 appearance-none cursor-pointer" id="gender">
+<option disabled="" selected="" value="">Select Gender</option>
+<option value="male">Male</option>
+<option value="female">Female</option>
+<option value="non-binary">Non-binary</option>
+<option value="prefer-not-to-say">Prefer not to say</option>
+</select>
+<span class="material-symbols-outlined absolute right-md top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none">expand_more</span>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-lg">
+<!-- Blood Type -->
+<div class="flex flex-col gap-sm">
+<label class="font-label-md text-label-md text-on-background">Blood Type <span class="text-error">*Critical for safety</span></label>
+<div class="grid grid-cols-4 gap-sm">
+<label class="cursor-pointer relative">
+<input class="peer sr-only" name="bloodType" type="radio" value="A"/>
+<div class="w-full py-2 text-center rounded-lg bg-surface border border-outline-variant/30 font-label-md text-label-md text-on-surface-variant peer-checked:bg-primary-container peer-checked:text-on-primary peer-checked:border-primary-container hover:bg-surface-container transition-colors">A</div>
+</label>
+<label class="cursor-pointer relative">
+<input class="peer sr-only" name="bloodType" type="radio" value="B"/>
+<div class="w-full py-2 text-center rounded-lg bg-surface border border-outline-variant/30 font-label-md text-label-md text-on-surface-variant peer-checked:bg-primary-container peer-checked:text-on-primary peer-checked:border-primary-container hover:bg-surface-container transition-colors">B</div>
+</label>
+<label class="cursor-pointer relative">
+<input class="peer sr-only" name="bloodType" type="radio" value="AB"/>
+<div class="w-full py-2 text-center rounded-lg bg-surface border border-outline-variant/30 font-label-md text-label-md text-on-surface-variant peer-checked:bg-primary-container peer-checked:text-on-primary peer-checked:border-primary-container hover:bg-surface-container transition-colors">AB</div>
+</label>
+<label class="cursor-pointer relative">
+<input class="peer sr-only" name="bloodType" type="radio" value="O"/>
+<div class="w-full py-2 text-center rounded-lg bg-surface border border-outline-variant/30 font-label-md text-label-md text-on-surface-variant peer-checked:bg-primary-container peer-checked:text-on-primary peer-checked:border-primary-container hover:bg-surface-container transition-colors">O</div>
+</label>
+</div>
+</div>
+<!-- Jersey Size -->
+<div class="flex flex-col gap-sm">
+<label class="font-label-md text-label-md text-on-background" for="jerseySize">Jersey Size (Unisex)</label>
+<div class="relative">
+<select class="w-full bg-surface font-body-md text-body-md text-on-background px-md py-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-container focus:bg-surface-container-lowest transition-all border border-outline-variant/30 hover:border-outline/50 appearance-none cursor-pointer" id="jerseySize">
+<option disabled="" selected="" value="">Select Size</option>
+<option value="xs">XS</option>
+<option value="s">S</option>
+<option value="m">M</option>
+<option value="l">L</option>
+<option value="xl">XL</option>
+<option value="xxl">XXL</option>
+</select>
+<span class="material-symbols-outlined absolute right-md top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none">apparel</span>
+</div>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="flex items-center justify-between pt-lg mt-md border-t border-outline-variant/20">
+<button class="font-label-md text-label-md text-on-surface-variant hover:text-primary-container flex items-center gap-xs transition-colors py-2 px-4 -ml-4 rounded-lg hover:bg-surface-container" type="button">
+<span class="material-symbols-outlined text-[20px]">arrow_back</span>
+              Cancel
+            </button>
+<button class="bg-[#F47B20] text-[#FFFFFF] font-label-md text-label-md px-xl py-3 rounded-full hover:shadow-lg hover:scale-[1.02] active:scale-[0.98] transition-all flex items-center gap-sm group" type="button">
+              Next Step
+              <span class="material-symbols-outlined text-[20px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</div>
+</form>
+</div>
+</div>
+</div>
+</div></main><footer class="w-full bg-surface-container-low pt-xxl pb-xl"><div class="w-full px-margin-desktop"><div class="grid grid-cols-1 md:grid-cols-3 gap-xl mb-xl"><div class="flex flex-col gap-md"><span class="font-headline-md text-headline-md text-primary-container">TRAILHUB</span><p class="font-body-md text-body-md text-on-surface-variant max-w-sm">Nurturing the outdoor community through premium trail running experiences across the globe.</p></div><div class="flex flex-col gap-sm"><span class="font-label-md text-label-md text-on-background uppercase tracking-widest">Platform</span><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary-container" href="#">Event Organizer</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary-container" href="#">Community Forum</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary-container" href="#">Trail Guidelines</a></div><div class="flex flex-col gap-sm"><span class="font-label-md text-label-md text-on-background uppercase tracking-widest">Contact</span><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary-container" href="#">Support</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary-container" href="#">Privacy Policy</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary-container" href="#">Terms of Service</a></div></div><div class="pt-lg border-t border-outline-variant flex justify-between items-center"><p class="font-label-sm text-label-sm text-on-surface-variant">© 2024 TrailHub. Built for the wild.</p><div class="flex gap-md"><span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary-container">share</span><span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary-container">mail</span></div></div></div></footer></body></html>

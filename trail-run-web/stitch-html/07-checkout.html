@@ -1,0 +1,201 @@
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={theme:{extend:{"colors":{"secondary-fixed-dim":"#bec9c4","on-primary-fixed-variant":"#1c4f3f","surface":"#f9f9ff","surface-container-lowest":"#ffffff","background":"#f9f9ff","on-tertiary-fixed":"#321200","error":"#ba1a1a","secondary":"#56615d","surface-tint":"#366756","secondary-fixed":"#dae5e0","on-secondary-container":"#5c6763","primary-fixed":"#b9eed7","on-secondary":"#ffffff","on-tertiary":"#ffffff","on-primary":"#ffffff","on-background":"#151c27","error-container":"#ffdad6","outline-variant":"#c0c9c3","on-tertiary-container":"#ff924a","tertiary-container":"#6d3000","inverse-on-surface":"#ebf1ff","primary-fixed-dim":"#9dd1bc","surface-container-low":"#f0f3ff","surface-container-highest":"#dce2f3","on-error-container":"#93000a","on-secondary-fixed-variant":"#3f4946","surface-variant":"#dce2f3","on-surface-variant":"#404944","inverse-surface":"#2a313d","on-surface":"#151c27","on-primary-container":"#85b9a4","tertiary-fixed-dim":"#ffb68b","surface-bright":"#f9f9ff","surface-container":"#e7eefe","on-error":"#ffffff","surface-dim":"#d3daea","primary-container":"#164a3a","surface-container-high":"#e2e8f8","inverse-primary":"#9dd1bc","on-tertiary-fixed-variant":"#753400","outline":"#707974","primary":"#003325","secondary-container":"#dae5e0","tertiary-fixed":"#ffdbc8","tertiary":"#4b1f00","on-primary-fixed":"#002117","on-secondary-fixed":"#141d1b"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"md":"16px","unit":"4px","margin-mobile":"16px","margin-desktop":"48px","xs":"4px","gutter":"24px","xxl":"80px","sm":"8px","lg":"24px","xl":"48px"},"fontFamily":{"body-lg":["Inter"],"headline-lg-mobile":["Inter"],"headline-lg":["Inter"],"display-lg":["Inter"],"label-md":["Inter"],"label-sm":["Inter"],"headline-md":["Inter"],"body-md":["Inter"]},"fontSize":{"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"headline-lg-mobile":["28px",{"lineHeight":"36px","fontWeight":"700"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.01em","fontWeight":"700"}],"display-lg":["48px",{"lineHeight":"56px","letterSpacing":"-0.02em","fontWeight":"700"}],"label-md":["14px",{"lineHeight":"20px","letterSpacing":"0.05em","fontWeight":"600"}],"label-sm":["12px",{"lineHeight":"16px","fontWeight":"500"}],"headline-md":["24px",{"lineHeight":"32px","fontWeight":"600"}],"body-md":["16px",{"lineHeight":"24px","fontWeight":"400"}]}}}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/></head><body class="bg-background font-body-md text-on-background"><header class="fixed top-0 w-full z-50 bg-surface-container-lowest/90 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 w-full px-margin-desktop flex items-center justify-between"><div class="flex items-center gap-xl"><span class="font-headline-lg text-headline-lg text-primary-container tracking-tight">TRAILHUB</span><nav class="hidden md:flex items-center gap-lg" data-active-classes="text-primary-container font-bold"><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary-container transition-colors" data-path="home" href="#">Home</a><a aria-current="page" class="transition-colors text-primary-container font-bold" data-path="events" href="#">Events</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary-container transition-colors" data-path="about" href="#">About</a></nav></div><div class="flex items-center gap-md"><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary-container" data-path="login" href="#">Login</a><a class="bg-primary-container text-on-primary font-label-md text-label-md px-lg py-sm rounded-full hover:shadow-lg transition-all" data-path="register" href="#">Register</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center ml-sm"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20"><div class="flex flex-col w-full relative">
+<div class="px-margin-desktop w-full max-w-[1280px] mx-auto pb-xxl">
+<div class="flex items-center gap-sm mb-lg pt-lg">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary-container transition-colors flex items-center gap-xs" href="#">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+        Back to Event
+      </a>
+</div>
+<div class="flex flex-col mb-xl">
+<span class="font-label-md text-label-md text-primary-container tracking-widest uppercase mb-sm">Secure Checkout</span>
+<h1 class="font-headline-lg text-headline-lg text-on-surface m-0 tracking-tight">Complete your Registration</h1>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-xl relative">
+<!-- Left Column: Event & Participant Details -->
+<div class="lg:col-span-7 flex flex-col gap-lg">
+<!-- Event Card Summary -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm flex flex-col sm:flex-row overflow-hidden relative group">
+<div class="absolute inset-0 bg-gradient-to-r from-primary-fixed-dim/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"></div>
+<div class="w-full sm:w-1/3 aspect-[4/3] sm:aspect-auto">
+<div class="w-full h-full bg-cover bg-center" data-alt="A breathtaking view of Mount Bromo at sunrise, with a rugged trail visible in the foreground. Morning mist settles in the caldera. Warm golden hour light highlights the textures of the volcanic landscape. The color palette emphasizes modern outdoor excellence with deep greens, earthy oranges, and bright morning sky." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCd3i5Ce8perkMsAoIDAirtMOImB_FJM2WeePKSbconE20BnFIjMPsmobPFdYDMpcp0gG8uvIdREL3MIS1yhGx8lR-TDUpq5sOqNEA8hyodyLjcwkUlr6kMUM693b2OHIXQLauUUUsiHTsoNPloC0-hwEvT4N7vbchYt2vgYonoxUoShgYrOpoKIh2a1vF9wf3sMzhLZPBXG5kNnwfa0M-1bKdhY192J7n1DIGhVFOOHEL2oqTw3E97fA')"></div>
+</div>
+<div class="p-lg flex flex-col justify-between flex-1 relative z-10">
+<div>
+<div class="flex justify-between items-start mb-sm">
+<span class="inline-block bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm px-sm py-unit rounded-full">Half Marathon - 21K</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Nov 12, 2024</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-xs">Bromo Tengger Trail Run</h2>
+<p class="font-body-md text-body-md text-on-surface-variant flex items-center gap-xs">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+                Bromo Tengger Semeru National Park, ID
+              </p>
+</div>
+</div>
+</div>
+<!-- Participant Info Form/Summary -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm p-lg">
+<div class="flex items-center justify-between mb-md">
+<h3 class="font-headline-md text-headline-md text-on-surface m-0">Participant Details</h3>
+<button class="font-label-md text-label-md text-primary-container hover:text-primary transition-colors">Edit</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+<div class="flex flex-col gap-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Full Name</span>
+<span class="font-body-md text-body-md text-on-surface">Alex Mercer</span>
+</div>
+<div class="flex flex-col gap-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Email</span>
+<span class="font-body-md text-body-md text-on-surface">alex.mercer@example.com</span>
+</div>
+<div class="flex flex-col gap-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Phone Number</span>
+<span class="font-body-md text-body-md text-on-surface">+62 812 3456 7890</span>
+</div>
+<div class="flex flex-col gap-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Emergency Contact</span>
+<span class="font-body-md text-body-md text-on-surface">Sarah Mercer (+62 899 7654 3210)</span>
+</div>
+<div class="flex flex-col gap-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Blood Type</span>
+<span class="font-body-md text-body-md text-on-surface">O+</span>
+</div>
+<div class="flex flex-col gap-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant">T-Shirt Size</span>
+<span class="font-body-md text-body-md text-on-surface">L (Large)</span>
+</div>
+</div>
+<div class="mt-md bg-surface-container-low p-md rounded-lg flex items-start gap-sm">
+<span class="material-symbols-outlined text-primary-container">info</span>
+<p class="font-body-md text-body-md text-on-surface-variant text-[14px]">Please ensure your emergency contact information is correct. This is critical for medical personnel during the event.</p>
+</div>
+</div>
+</div>
+<!-- Right Column: Order Summary & Payment -->
+<div class="lg:col-span-5 relative">
+<div class="sticky top-24 flex flex-col gap-lg">
+<!-- Order Summary Card -->
+<div class="bg-surface-container-lowest rounded-xl shadow-md p-lg relative overflow-hidden">
+<!-- Decorative blur -->
+<div class="absolute -top-10 -right-10 w-32 h-32 bg-primary-fixed-dim/20 rounded-full blur-2xl pointer-events-none"></div>
+<h3 class="font-headline-md text-headline-md text-on-surface m-0 mb-md relative z-10">Order Summary</h3>
+<div class="flex flex-col gap-sm mb-lg relative z-10">
+<div class="flex justify-between items-center">
+<span class="font-body-md text-body-md text-on-surface-variant">Registration Fee (21K)</span>
+<span class="font-body-md text-body-md text-on-surface font-semibold">Rp 750.000</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="font-body-md text-body-md text-on-surface-variant">Processing Fee</span>
+<span class="font-body-md text-body-md text-on-surface font-semibold">Rp 15.000</span>
+</div>
+<div class="w-full h-[1px] bg-outline-variant my-sm"></div>
+<div class="flex justify-between items-end">
+<span class="font-headline-md text-headline-md text-on-surface">Total</span>
+<div class="flex flex-col items-end">
+<span class="font-display-lg text-display-lg text-primary-container tracking-tight leading-none">Rp 765.000</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-unit">Includes all taxes and fees</span>
+</div>
+</div>
+</div>
+<h4 class="font-label-md text-label-md text-on-surface uppercase tracking-widest mb-md">Select Payment Method</h4>
+<div class="flex flex-col gap-sm mb-xl" id="payment-methods">
+<!-- Payment Option 1: QRIS -->
+<label class="relative bg-surface rounded-lg p-md cursor-pointer group hover:bg-surface-container transition-colors shadow-sm ring-1 ring-outline-variant hover:ring-primary-container">
+<input checked="" class="peer sr-only" name="payment" type="radio" value="qris"/>
+<div class="absolute inset-0 rounded-lg ring-2 ring-primary-container opacity-0 peer-checked:opacity-100 transition-opacity pointer-events-none"></div>
+<div class="flex justify-between items-center relative z-10">
+<div class="flex items-center gap-md">
+<div class="w-5 h-5 rounded-full ring-1 ring-outline-variant flex items-center justify-center peer-checked:ring-primary-container bg-surface-container-lowest">
+<div class="w-3 h-3 rounded-full bg-primary-container scale-0 peer-checked:scale-100 transition-transform duration-200"></div>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface">QRIS</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Pay with any mobile banking app</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary-container transition-colors">qr_code_scanner</span>
+</div>
+</label>
+<!-- Payment Option 2: Virtual Account -->
+<label class="relative bg-surface rounded-lg p-md cursor-pointer group hover:bg-surface-container transition-colors shadow-sm ring-1 ring-outline-variant hover:ring-primary-container">
+<input class="peer sr-only" name="payment" type="radio" value="va"/>
+<div class="absolute inset-0 rounded-lg ring-2 ring-primary-container opacity-0 peer-checked:opacity-100 transition-opacity pointer-events-none"></div>
+<div class="flex justify-between items-center relative z-10">
+<div class="flex items-center gap-md">
+<div class="w-5 h-5 rounded-full ring-1 ring-outline-variant flex items-center justify-center bg-surface-container-lowest">
+<div class="w-3 h-3 rounded-full bg-primary-container scale-0 peer-checked:scale-100 transition-transform duration-200 hidden"></div>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface">Virtual Account</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Bank Transfer (BCA, Mandiri, BNI)</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary-container transition-colors">account_balance</span>
+</div>
+</label>
+<!-- Payment Option 3: E-Wallet -->
+<label class="relative bg-surface rounded-lg p-md cursor-pointer group hover:bg-surface-container transition-colors shadow-sm ring-1 ring-outline-variant hover:ring-primary-container">
+<input class="peer sr-only" name="payment" type="radio" value="ewallet"/>
+<div class="absolute inset-0 rounded-lg ring-2 ring-primary-container opacity-0 peer-checked:opacity-100 transition-opacity pointer-events-none"></div>
+<div class="flex justify-between items-center relative z-10">
+<div class="flex items-center gap-md">
+<div class="w-5 h-5 rounded-full ring-1 ring-outline-variant flex items-center justify-center bg-surface-container-lowest">
+<div class="w-3 h-3 rounded-full bg-primary-container scale-0 peer-checked:scale-100 transition-transform duration-200 hidden"></div>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface">E-Wallet</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">GoPay, OVO, Dana</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary-container transition-colors">account_balance_wallet</span>
+</div>
+</label>
+</div>
+<button class="w-full bg-[#F47B20] text-on-primary font-label-md text-label-md py-md rounded-lg shadow-md hover:shadow-xl hover:bg-[#e06c15] transition-all transform hover:-translate-y-[1px] flex justify-center items-center gap-sm relative overflow-hidden group">
+<span class="relative z-10 uppercase tracking-widest">Bayar Sekarang</span>
+<span class="material-symbols-outlined relative z-10 text-[18px]">lock</span>
+<div class="absolute inset-0 bg-white/20 translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-700 ease-in-out"></div>
+</button>
+<p class="font-label-sm text-label-sm text-on-surface-variant text-center mt-md text-[12px]">
+              By clicking "Bayar Sekarang", you agree to TrailHub's <a class="text-primary-container underline hover:text-primary" href="#">Terms & Conditions</a> and <a class="text-primary-container underline hover:text-primary" href="#">Waiver</a>.
+            </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Simple interaction for custom radio buttons
+  document.querySelectorAll('input[name="payment"]').forEach(input => {
+    input.addEventListener('change', (e) => {
+      // Reset all indicators
+      document.querySelectorAll('#payment-methods .w-3').forEach(indicator => {
+        indicator.classList.remove('scale-100');
+        indicator.classList.add('scale-0');
+        indicator.classList.add('hidden');
+      });
+      
+      // Show active indicator
+      if(e.target.checked) {
+        const indicator = e.target.closest('label').querySelector('.w-3');
+        indicator.classList.remove('hidden');
+        // Small delay to allow display:block to apply before animating scale
+        setTimeout(() => {
+          indicator.classList.remove('scale-0');
+          indicator.classList.add('scale-100');
+        }, 10);
+      }
+    });
+    
+    // Initialize checked state on load
+    if(input.checked) {
+       const indicator = input.closest('label').querySelector('.w-3');
+       indicator.classList.remove('hidden');
+       indicator.classList.remove('scale-0');
+       indicator.classList.add('scale-100');
+    }
+  });
+</script></main><footer class="w-full bg-surface-container-low pt-xxl pb-xl"><div class="w-full px-margin-desktop"><div class="grid grid-cols-1 md:grid-cols-3 gap-xl mb-xl"><div class="flex flex-col gap-md"><span class="font-headline-md text-headline-md text-primary-container">TRAILHUB</span><p class="font-body-md text-body-md text-on-surface-variant max-w-sm">Nurturing the outdoor community through premium trail running experiences across the globe.</p></div><div class="flex flex-col gap-sm"><span class="font-label-md text-label-md text-on-background uppercase tracking-widest">Platform</span><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary-container" href="#">Event Organizer</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary-container" href="#">Community Forum</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary-container" href="#">Trail Guidelines</a></div><div class="flex flex-col gap-sm"><span class="font-label-md text-label-md text-on-background uppercase tracking-widest">Contact</span><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary-container" href="#">Support</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary-container" href="#">Privacy Policy</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary-container" href="#">Terms of Service</a></div></div><div class="pt-lg border-t border-outline-variant flex justify-between items-center"><p class="font-label-sm text-label-sm text-on-surface-variant">© 2024 TrailHub. Built for the wild.</p><div class="flex gap-md"><span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary-container">share</span><span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary-container">mail</span></div></div></div></footer></body></html>

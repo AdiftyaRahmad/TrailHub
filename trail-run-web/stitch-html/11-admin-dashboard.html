@@ -1,0 +1,326 @@
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={theme:{extend:{"colors":{"secondary-fixed-dim":"#bec9c4","on-primary-fixed-variant":"#1c4f3f","surface":"#f9f9ff","surface-container-lowest":"#ffffff","background":"#f9f9ff","on-tertiary-fixed":"#321200","error":"#ba1a1a","secondary":"#56615d","surface-tint":"#366756","secondary-fixed":"#dae5e0","on-secondary-container":"#5c6763","primary-fixed":"#b9eed7","on-secondary":"#ffffff","on-tertiary":"#ffffff","on-primary":"#ffffff","on-background":"#151c27","error-container":"#ffdad6","outline-variant":"#c0c9c3","on-tertiary-container":"#ff924a","tertiary-container":"#6d3000","inverse-on-surface":"#ebf1ff","primary-fixed-dim":"#9dd1bc","surface-container-low":"#f0f3ff","surface-container-highest":"#dce2f3","on-error-container":"#93000a","on-secondary-fixed-variant":"#3f4946","surface-variant":"#dce2f3","on-surface-variant":"#404944","inverse-surface":"#2a313d","on-surface":"#151c27","on-primary-container":"#85b9a4","tertiary-fixed-dim":"#ffb68b","surface-bright":"#f9f9ff","surface-container":"#e7eefe","on-error":"#ffffff","surface-dim":"#d3daea","primary-container":"#164a3a","surface-container-high":"#e2e8f8","inverse-primary":"#9dd1bc","on-tertiary-fixed-variant":"#753400","outline":"#707974","primary":"#003325","secondary-container":"#dae5e0","tertiary-fixed":"#ffdbc8","tertiary":"#4b1f00","on-primary-fixed":"#002117","on-secondary-fixed":"#141d1b"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"md":"16px","unit":"4px","margin-mobile":"16px","margin-desktop":"48px","xs":"4px","gutter":"24px","xxl":"80px","sm":"8px","lg":"24px","xl":"48px"},"fontFamily":{"body-lg":["Inter"],"headline-lg-mobile":["Inter"],"headline-lg":["Inter"],"display-lg":["Inter"],"label-md":["Inter"],"label-sm":["Inter"],"headline-md":["Inter"],"body-md":["Inter"]},"fontSize":{"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"headline-lg-mobile":["28px",{"lineHeight":"36px","fontWeight":"700"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.01em","fontWeight":"700"}],"display-lg":["48px",{"lineHeight":"56px","letterSpacing":"-0.02em","fontWeight":"700"}],"label-md":["14px",{"lineHeight":"20px","letterSpacing":"0.05em","fontWeight":"600"}],"label-sm":["12px",{"lineHeight":"16px","fontWeight":"500"}],"headline-md":["24px",{"lineHeight":"32px","fontWeight":"600"}],"body-md":["16px",{"lineHeight":"24px","fontWeight":"400"}]}}}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/></head><body class="bg-background font-body-md text-on-background"><header class="fixed top-0 w-full z-50 bg-surface-container-lowest/90 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 w-full px-margin-desktop flex items-center justify-between"><div class="flex items-center gap-xl"><span class="font-headline-lg text-headline-lg text-primary-container tracking-tight">TRAILHUB</span><nav class="hidden md:flex items-center gap-lg" data-active-classes="text-primary-container font-bold"><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary-container transition-colors" data-path="home" href="#">Home</a><a aria-current="page" class="transition-colors text-primary-container font-bold" data-path="events" href="#">Events</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary-container transition-colors" data-path="about" href="#">About</a></nav></div><div class="flex items-center gap-md"><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary-container" data-path="login" href="#">Login</a><a class="bg-primary-container text-on-primary font-label-md text-label-md px-lg py-sm rounded-full hover:shadow-lg transition-all" data-path="register" href="#">Register</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center ml-sm"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20"><div class="flex flex-col w-full h-full relative">
+<!-- Desktop Structure -->
+<div class="flex h-[calc(100vh-80px)] w-full">
+<!-- Sidebar -->
+<aside class="w-64 bg-surface-container-lowest h-full hidden lg:flex flex-col border-r border-outline-variant shrink-0">
+<nav class="flex flex-col gap-sm py-lg px-md w-full mt-lg">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest pl-sm mb-sm">Menu</span>
+<a class="flex items-center gap-md px-sm py-md rounded-lg bg-secondary-container text-on-secondary-container transition-colors" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+<span class="font-label-md text-label-md">Dashboard</span>
+</a>
+<a class="flex items-center gap-md px-sm py-md rounded-lg text-on-surface hover:bg-surface-container-high transition-colors group" href="#">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary-container transition-colors">group</span>
+<span class="font-label-md text-label-md">Users</span>
+</a>
+<a class="flex items-center gap-md px-sm py-md rounded-lg text-on-surface hover:bg-surface-container-high transition-colors group" href="#">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary-container transition-colors">assignment_ind</span>
+<span class="font-label-md text-label-md">Organizers</span>
+</a>
+<a class="flex items-center gap-md px-sm py-md rounded-lg text-on-surface hover:bg-surface-container-high transition-colors group" href="#">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary-container transition-colors">event</span>
+<span class="font-label-md text-label-md">Events</span>
+<span class="ml-auto bg-primary-container text-on-primary font-label-sm text-label-sm rounded-full px-2 py-0.5">12</span>
+</a>
+<a class="flex items-center gap-md px-sm py-md rounded-lg text-on-surface hover:bg-surface-container-high transition-colors group" href="#">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary-container transition-colors">how_to_reg</span>
+<span class="font-label-md text-label-md">Pendaftaran</span>
+</a>
+<a class="flex items-center gap-md px-sm py-md rounded-lg text-on-surface hover:bg-surface-container-high transition-colors group" href="#">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary-container transition-colors">payments</span>
+<span class="font-label-md text-label-md">Transaksi</span>
+</a>
+<a class="flex items-center gap-md px-sm py-md rounded-lg text-on-surface hover:bg-surface-container-high transition-colors group" href="#">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary-container transition-colors">qr_code_scanner</span>
+<span class="font-label-md text-label-md">Check-in</span>
+</a>
+</nav>
+<div class="mt-auto p-md w-full border-t border-outline-variant/30">
+<div class="flex items-center gap-md rounded-lg p-sm bg-surface-container-low cursor-pointer hover:bg-surface-container transition-colors">
+<img class="w-10 h-10 rounded-full object-cover" data-alt="A portrait photograph of a fit trail runner, outdoors in modern technical gear, natural lighting, moody atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFkO0MVjUDKuQKbwV5VZ10_hRJ-JYzvSkrK_YmUlSVwnzcmGDKanJTqzkkJ8qsuA02S0zUXV7FhQM7Y31hpMSbMZjTsgJvOaN3-gKPbjq194ypiX-Hs0qdCISuCyXBvv23v29-8JBtuVMx_P3zbFabhpajIDuSeUm56egzx3wSXhlE0GleK1O3AYH0KLHivHs4a6WSW6yeesLI2LzYRY8JHn9gl77y1IuoiVSa4U4AIy2J7sCYbfSvsA"/>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md text-on-surface truncate">Admin Root</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate">System Owner</span>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Content Area -->
+<div class="flex-1 overflow-y-auto w-full bg-background relative">
+<!-- Decorative bg blur -->
+<div class="absolute top-0 right-0 w-[600px] h-[600px] bg-primary-fixed-dim/20 rounded-full blur-[100px] pointer-events-none -z-10 transform translate-x-1/3 -translate-y-1/3"></div>
+<div class="px-margin-desktop py-xl flex flex-col gap-xl max-w-[1280px] mx-auto w-full">
+<!-- Page Header -->
+<div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-md">
+<div class="flex flex-col gap-xs">
+<div class="flex items-center gap-sm">
+<div class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Live Status</span>
+</div>
+<h1 class="font-display-lg text-display-lg text-on-background">System Overview</h1>
+</div>
+<div class="flex gap-md">
+<button class="flex items-center gap-sm px-md py-sm rounded-lg border border-outline text-on-surface font-label-md text-label-md hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-[18px]">download</span>
+                        Export Report
+                    </button>
+<button class="flex items-center gap-sm px-md py-sm rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:shadow-md transition-shadow">
+<span class="material-symbols-outlined text-[18px]">add</span>
+                        New Event
+                    </button>
+</div>
+</div>
+<!-- Metric Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-lg">
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl p-md flex flex-col gap-md relative overflow-hidden group hover:shadow-lg transition-all duration-300">
+<div class="flex justify-between items-start">
+<div class="p-sm bg-surface-container rounded-lg group-hover:bg-primary-container group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-primary-container group-hover:text-on-primary transition-colors">group</span>
+</div>
+<span class="flex items-center text-primary-container font-label-sm text-label-sm bg-primary-fixed px-2 py-0.5 rounded-full">
+<span class="material-symbols-outlined text-[14px] mr-1">trending_up</span> +12%
+                        </span>
+</div>
+<div class="flex flex-col gap-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Total Users</span>
+<span class="font-headline-lg text-headline-lg text-on-background">24,592</span>
+</div>
+<!-- Sparkline -->
+<div class="absolute bottom-0 left-0 w-full h-8 opacity-20 pointer-events-none">
+<svg class="w-full h-full text-primary-container" preserveaspectratio="none" viewbox="0 0 100 20">
+<path d="M0,20 L0,15 L10,12 L20,18 L30,5 L40,8 L50,2 L60,10 L70,4 L80,12 L90,2 L100,8 L100,20 Z" fill="currentColor"></path>
+</svg>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest rounded-xl p-md flex flex-col gap-md relative overflow-hidden group hover:shadow-lg transition-all duration-300">
+<div class="flex justify-between items-start">
+<div class="p-sm bg-surface-container rounded-lg group-hover:bg-primary-container group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-primary-container group-hover:text-on-primary transition-colors">assignment_ind</span>
+</div>
+<span class="flex items-center text-primary-container font-label-sm text-label-sm bg-primary-fixed px-2 py-0.5 rounded-full">
+<span class="material-symbols-outlined text-[14px] mr-1">trending_up</span> +5%
+                        </span>
+</div>
+<div class="flex flex-col gap-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Total Organizers</span>
+<span class="font-headline-lg text-headline-lg text-on-background">342</span>
+</div>
+<div class="absolute bottom-0 left-0 w-full h-8 opacity-20 pointer-events-none">
+<svg class="w-full h-full text-primary-container" preserveaspectratio="none" viewbox="0 0 100 20">
+<path d="M0,20 L0,10 L20,15 L40,5 L60,12 L80,3 L100,9 L100,20 Z" fill="currentColor"></path>
+</svg>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest rounded-xl p-md flex flex-col gap-md relative overflow-hidden group hover:shadow-lg transition-all duration-300">
+<div class="flex justify-between items-start">
+<div class="p-sm bg-surface-container rounded-lg group-hover:bg-primary-container group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-primary-container group-hover:text-on-primary transition-colors">event</span>
+</div>
+</div>
+<div class="flex flex-col gap-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Active Events</span>
+<span class="font-headline-lg text-headline-lg text-on-background">89</span>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="bg-surface-container-lowest rounded-xl p-md flex flex-col gap-md relative overflow-hidden group hover:shadow-lg transition-all duration-300">
+<div class="flex justify-between items-start">
+<div class="p-sm bg-surface-container rounded-lg group-hover:bg-primary-container group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-primary-container group-hover:text-on-primary transition-colors">how_to_reg</span>
+</div>
+<span class="flex items-center text-primary-container font-label-sm text-label-sm bg-primary-fixed px-2 py-0.5 rounded-full">
+<span class="material-symbols-outlined text-[14px] mr-1">trending_up</span> +24%
+                        </span>
+</div>
+<div class="flex flex-col gap-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Total Registrations</span>
+<span class="font-headline-lg text-headline-lg text-on-background">12.4k</span>
+</div>
+<div class="absolute bottom-0 left-0 w-full h-8 opacity-20 pointer-events-none">
+<svg class="w-full h-full text-primary-container" preserveaspectratio="none" viewbox="0 0 100 20">
+<path d="M0,20 L0,5 L15,10 L30,2 L45,15 L60,4 L75,12 L90,1 L100,6 L100,20 Z" fill="currentColor"></path>
+</svg>
+</div>
+</div>
+<!-- Card 5 -->
+<div class="bg-surface-container-lowest rounded-xl p-md flex flex-col gap-md relative overflow-hidden group hover:shadow-lg transition-all duration-300">
+<div class="flex justify-between items-start">
+<div class="p-sm bg-surface-container rounded-lg group-hover:bg-primary-container group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-primary-container group-hover:text-on-primary transition-colors">payments</span>
+</div>
+</div>
+<div class="flex flex-col gap-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Total Transactions</span>
+<span class="font-headline-lg text-headline-lg text-on-background">$1.2M</span>
+</div>
+<div class="absolute bottom-0 left-0 w-full h-8 opacity-20 pointer-events-none">
+<svg class="w-full h-full text-primary-container" preserveaspectratio="none" viewbox="0 0 100 20">
+<path d="M0,20 L0,18 L25,12 L50,15 L75,5 L100,8 L100,20 Z" fill="currentColor"></path>
+</svg>
+</div>
+</div>
+</div>
+<!-- Bento Layout for Charts / Data -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-lg">
+<!-- Main Activity Chart -->
+<div class="lg:col-span-2 bg-surface-container-lowest rounded-xl p-lg flex flex-col gap-lg shadow-sm">
+<div class="flex justify-between items-center">
+<span class="font-headline-md text-headline-md text-on-background">Registration Activity</span>
+<div class="flex gap-sm">
+<button class="font-label-sm text-label-sm px-3 py-1 rounded-full bg-surface-container text-on-surface-variant hover:bg-surface-variant transition-colors">7D</button>
+<button class="font-label-sm text-label-sm px-3 py-1 rounded-full bg-primary-container text-on-primary shadow-sm">30D</button>
+<button class="font-label-sm text-label-sm px-3 py-1 rounded-full bg-surface-container text-on-surface-variant hover:bg-surface-variant transition-colors">1Y</button>
+</div>
+</div>
+<!-- Fake Chart Visual -->
+<div class="w-full h-64 relative flex items-end justify-between pt-lg">
+<!-- Grid Lines -->
+<div class="absolute inset-0 flex flex-col justify-between pointer-events-none pb-8">
+<div class="w-full h-px bg-outline-variant/30"></div>
+<div class="w-full h-px bg-outline-variant/30"></div>
+<div class="w-full h-px bg-outline-variant/30"></div>
+<div class="w-full h-px bg-outline-variant/30"></div>
+<div class="w-full h-px bg-outline-variant/30"></div>
+</div>
+<!-- Bars -->
+<div class="w-8 bg-surface-container rounded-t-sm hover:bg-primary-fixed-dim transition-colors h-[40%] group relative"><span class="absolute -top-6 left-1/2 -translate-x-1/2 font-label-sm text-label-sm text-on-surface opacity-0 group-hover:opacity-100 transition-opacity">4k</span></div>
+<div class="w-8 bg-surface-container rounded-t-sm hover:bg-primary-fixed-dim transition-colors h-[60%] group relative"><span class="absolute -top-6 left-1/2 -translate-x-1/2 font-label-sm text-label-sm text-on-surface opacity-0 group-hover:opacity-100 transition-opacity">6k</span></div>
+<div class="w-8 bg-surface-container rounded-t-sm hover:bg-primary-fixed-dim transition-colors h-[30%] group relative"><span class="absolute -top-6 left-1/2 -translate-x-1/2 font-label-sm text-label-sm text-on-surface opacity-0 group-hover:opacity-100 transition-opacity">3k</span></div>
+<div class="w-8 bg-surface-container rounded-t-sm hover:bg-primary-fixed-dim transition-colors h-[80%] group relative"><span class="absolute -top-6 left-1/2 -translate-x-1/2 font-label-sm text-label-sm text-on-surface opacity-0 group-hover:opacity-100 transition-opacity">8k</span></div>
+<div class="w-8 bg-primary-container rounded-t-sm hover:bg-primary-fixed-dim transition-colors h-[100%] group relative"><span class="absolute -top-6 left-1/2 -translate-x-1/2 font-label-sm text-label-sm text-on-surface opacity-0 group-hover:opacity-100 transition-opacity">10k</span></div>
+<div class="w-8 bg-surface-container rounded-t-sm hover:bg-primary-fixed-dim transition-colors h-[50%] group relative"><span class="absolute -top-6 left-1/2 -translate-x-1/2 font-label-sm text-label-sm text-on-surface opacity-0 group-hover:opacity-100 transition-opacity">5k</span></div>
+<div class="w-8 bg-surface-container rounded-t-sm hover:bg-primary-fixed-dim transition-colors h-[70%] group relative"><span class="absolute -top-6 left-1/2 -translate-x-1/2 font-label-sm text-label-sm text-on-surface opacity-0 group-hover:opacity-100 transition-opacity">7k</span></div>
+</div>
+<div class="flex justify-between w-full font-label-sm text-label-sm text-on-surface-variant px-2">
+<span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+</div>
+</div>
+<!-- Donut Chart / Breakdown -->
+<div class="bg-surface-container-lowest rounded-xl p-lg flex flex-col gap-lg shadow-sm justify-between">
+<span class="font-headline-md text-headline-md text-on-background">Event Types</span>
+<div class="relative w-48 h-48 mx-auto flex items-center justify-center">
+<svg class="w-full h-full transform -rotate-90" viewbox="0 0 36 36">
+<!-- Background Circle -->
+<path class="text-surface-container" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-dasharray="100, 100" stroke-width="4"></path>
+<!-- Segment 1 (Ultra) -->
+<path class="text-primary-container" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-dasharray="45, 100" stroke-width="4"></path>
+<!-- Segment 2 (Trail Marathon) -->
+<path class="text-tertiary-container" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-dasharray="30, 100" stroke-dashoffset="-45" stroke-width="4"></path>
+<!-- Segment 3 (Short Course) -->
+<path class="text-primary-fixed-dim" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-dasharray="25, 100" stroke-dashoffset="-75" stroke-width="4"></path>
+</svg>
+<div class="absolute flex flex-col items-center">
+<span class="font-headline-lg text-headline-lg text-on-background">89</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Total Events</span>
+</div>
+</div>
+<div class="flex flex-col gap-sm mt-md">
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-xs"><div class="w-3 h-3 rounded-full bg-primary-container"></div><span class="font-label-md text-label-md text-on-surface">Ultra (>50k)</span></div>
+<span class="font-body-md text-body-md text-on-surface-variant">45%</span>
+</div>
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-xs"><div class="w-3 h-3 rounded-full bg-tertiary-container"></div><span class="font-label-md text-label-md text-on-surface">Marathon (42k)</span></div>
+<span class="font-body-md text-body-md text-on-surface-variant">30%</span>
+</div>
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-xs"><div class="w-3 h-3 rounded-full bg-primary-fixed-dim"></div><span class="font-label-md text-label-md text-on-surface">Short (<21k)</span></div>
+<span class="font-body-md text-body-md text-on-surface-variant">25%</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Recent Transactions Data Table -->
+<div class="bg-surface-container-lowest rounded-xl p-lg flex flex-col gap-md shadow-sm mb-xxl">
+<div class="flex justify-between items-center mb-sm">
+<span class="font-headline-md text-headline-md text-on-background">Recent Transactions</span>
+<button class="font-label-md text-label-md text-primary-container hover:text-primary transition-colors flex items-center gap-xs">
+                        View All <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="border-b border-outline-variant/50">
+<th class="py-md px-sm font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Tx ID</th>
+<th class="py-md px-sm font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">User</th>
+<th class="py-md px-sm font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Event</th>
+<th class="py-md px-sm font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Amount</th>
+<th class="py-md px-sm font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Date</th>
+<th class="py-md px-sm font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Status</th>
+</tr>
+</thead>
+<tbody class="font-body-md text-body-md text-on-surface">
+<tr class="border-b border-outline-variant/20 hover:bg-surface-container-low transition-colors group">
+<td class="py-md px-sm font-mono text-sm text-on-surface-variant">#TX-8921</td>
+<td class="py-md px-sm">
+<div class="flex items-center gap-sm">
+<div class="w-8 h-8 rounded-full bg-surface-variant flex items-center justify-center font-label-sm text-primary-container">JD</div>
+<span class="font-label-md">John Doe</span>
+</div>
+</td>
+<td class="py-md px-sm">Alpine 100k Ultra</td>
+<td class="py-md px-sm font-label-md">$245.00</td>
+<td class="py-md px-sm text-on-surface-variant">Oct 24, 2024</td>
+<td class="py-md px-sm">
+<span class="inline-flex items-center px-2 py-1 rounded-md bg-secondary-container text-on-secondary-container font-label-sm text-[11px] uppercase tracking-wider">Completed</span>
+</td>
+</tr>
+<tr class="border-b border-outline-variant/20 hover:bg-surface-container-low transition-colors group">
+<td class="py-md px-sm font-mono text-sm text-on-surface-variant">#TX-8920</td>
+<td class="py-md px-sm">
+<div class="flex items-center gap-sm">
+<div class="w-8 h-8 rounded-full bg-surface-variant flex items-center justify-center font-label-sm text-primary-container">SA</div>
+<span class="font-label-md">Sarah Anders</span>
+</div>
+</td>
+<td class="py-md px-sm">Desert Ridge 50 Miler</td>
+<td class="py-md px-sm font-label-md">$180.00</td>
+<td class="py-md px-sm text-on-surface-variant">Oct 24, 2024</td>
+<td class="py-md px-sm">
+<span class="inline-flex items-center px-2 py-1 rounded-md bg-secondary-container text-on-secondary-container font-label-sm text-[11px] uppercase tracking-wider">Completed</span>
+</td>
+</tr>
+<tr class="border-b border-outline-variant/20 hover:bg-surface-container-low transition-colors group">
+<td class="py-md px-sm font-mono text-sm text-on-surface-variant">#TX-8919</td>
+<td class="py-md px-sm">
+<div class="flex items-center gap-sm">
+<div class="w-8 h-8 rounded-full bg-surface-variant flex items-center justify-center font-label-sm text-primary-container">MR</div>
+<span class="font-label-md">Mike Ross</span>
+</div>
+</td>
+<td class="py-md px-sm">Coastal Trail 25k</td>
+<td class="py-md px-sm font-label-md">$85.00</td>
+<td class="py-md px-sm text-on-surface-variant">Oct 23, 2024</td>
+<td class="py-md px-sm">
+<span class="inline-flex items-center px-2 py-1 rounded-md bg-error-container text-on-error-container font-label-sm text-[11px] uppercase tracking-wider">Failed</span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="py-md px-sm font-mono text-sm text-on-surface-variant">#TX-8918</td>
+<td class="py-md px-sm">
+<div class="flex items-center gap-sm">
+<div class="w-8 h-8 rounded-full bg-surface-variant flex items-center justify-center font-label-sm text-primary-container">EK</div>
+<span class="font-label-md">Elena Kuro</span>
+</div>
+</td>
+<td class="py-md px-sm">Pine Mountain Ascent</td>
+<td class="py-md px-sm font-label-md">$110.00</td>
+<td class="py-md px-sm text-on-surface-variant">Oct 23, 2024</td>
+<td class="py-md px-sm">
+<span class="inline-flex items-center px-2 py-1 rounded-md bg-surface-variant text-on-surface-variant font-label-sm text-[11px] uppercase tracking-wider">Pending</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div></main><footer class="w-full bg-surface-container-low pt-xxl pb-xl"><div class="w-full px-margin-desktop"><div class="grid grid-cols-1 md:grid-cols-3 gap-xl mb-xl"><div class="flex flex-col gap-md"><span class="font-headline-md text-headline-md text-primary-container">TRAILHUB</span><p class="font-body-md text-body-md text-on-surface-variant max-w-sm">Nurturing the outdoor community through premium trail running experiences across the globe.</p></div><div class="flex flex-col gap-sm"><span class="font-label-md text-label-md text-on-background uppercase tracking-widest">Platform</span><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary-container" href="#">Event Organizer</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary-container" href="#">Community Forum</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary-container" href="#">Trail Guidelines</a></div><div class="flex flex-col gap-sm"><span class="font-label-md text-label-md text-on-background uppercase tracking-widest">Contact</span><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary-container" href="#">Support</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary-container" href="#">Privacy Policy</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary-container" href="#">Terms of Service</a></div></div><div class="pt-lg border-t border-outline-variant flex justify-between items-center"><p class="font-label-sm text-label-sm text-on-surface-variant">© 2024 TrailHub. Built for the wild.</p><div class="flex gap-md"><span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary-container">share</span><span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary-container">mail</span></div></div></div></footer></body></html>

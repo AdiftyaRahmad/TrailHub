@@ -1,0 +1,243 @@
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={theme:{extend:{"colors":{"secondary-fixed-dim":"#bec9c4","on-primary-fixed-variant":"#1c4f3f","surface":"#f9f9ff","surface-container-lowest":"#ffffff","background":"#f9f9ff","on-tertiary-fixed":"#321200","error":"#ba1a1a","secondary":"#56615d","surface-tint":"#366756","secondary-fixed":"#dae5e0","on-secondary-container":"#5c6763","primary-fixed":"#b9eed7","on-secondary":"#ffffff","on-tertiary":"#ffffff","on-primary":"#ffffff","on-background":"#151c27","error-container":"#ffdad6","outline-variant":"#c0c9c3","on-tertiary-container":"#ff924a","tertiary-container":"#6d3000","inverse-on-surface":"#ebf1ff","primary-fixed-dim":"#9dd1bc","surface-container-low":"#f0f3ff","surface-container-highest":"#dce2f3","on-error-container":"#93000a","on-secondary-fixed-variant":"#3f4946","surface-variant":"#dce2f3","on-surface-variant":"#404944","inverse-surface":"#2a313d","on-surface":"#151c27","on-primary-container":"#85b9a4","tertiary-fixed-dim":"#ffb68b","surface-bright":"#f9f9ff","surface-container":"#e7eefe","on-error":"#ffffff","surface-dim":"#d3daea","primary-container":"#164a3a","surface-container-high":"#e2e8f8","inverse-primary":"#9dd1bc","on-tertiary-fixed-variant":"#753400","outline":"#707974","primary":"#003325","secondary-container":"#dae5e0","tertiary-fixed":"#ffdbc8","tertiary":"#4b1f00","on-primary-fixed":"#002117","on-secondary-fixed":"#141d1b"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"md":"16px","unit":"4px","margin-mobile":"16px","margin-desktop":"48px","xs":"4px","gutter":"24px","xxl":"80px","sm":"8px","lg":"24px","xl":"48px"},"fontFamily":{"body-lg":["Inter"],"headline-lg-mobile":["Inter"],"headline-lg":["Inter"],"display-lg":["Inter"],"label-md":["Inter"],"label-sm":["Inter"],"headline-md":["Inter"],"body-md":["Inter"]},"fontSize":{"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"headline-lg-mobile":["28px",{"lineHeight":"36px","fontWeight":"700"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.01em","fontWeight":"700"}],"display-lg":["48px",{"lineHeight":"56px","letterSpacing":"-0.02em","fontWeight":"700"}],"label-md":["14px",{"lineHeight":"20px","letterSpacing":"0.05em","fontWeight":"600"}],"label-sm":["12px",{"lineHeight":"16px","fontWeight":"500"}],"headline-md":["24px",{"lineHeight":"32px","fontWeight":"600"}],"body-md":["16px",{"lineHeight":"24px","fontWeight":"400"}]}}}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/></head><body class="bg-background font-body-md text-on-background"><header class="fixed top-0 w-full z-50 bg-surface-container-lowest/90 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 w-full px-margin-desktop flex items-center justify-between"><div class="flex items-center gap-xl"><span class="font-headline-lg text-headline-lg text-primary-container tracking-tight">TRAILHUB</span><nav class="hidden md:flex items-center gap-lg" data-active-classes="text-primary-container font-bold"><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary-container transition-colors" data-path="home" href="#">Home</a><a aria-current="page" class="transition-colors text-primary-container font-bold" data-path="events" href="#">Events</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary-container transition-colors" data-path="about" href="#">About</a></nav></div><div class="flex items-center gap-md"><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary-container" data-path="login" href="#">Login</a><a class="bg-primary-container text-on-primary font-label-md text-label-md px-lg py-sm rounded-full hover:shadow-lg transition-all" data-path="register" href="#">Register</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center ml-sm"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20"><div class="flex flex-col w-full">
+<!-- Header Area -->
+<section class="w-full px-margin-desktop py-xl bg-surface-container-low flex flex-col items-center justify-center relative overflow-hidden">
+<!-- Decorative bg blur -->
+<div class="absolute top-0 right-0 w-96 h-96 bg-primary-fixed-dim/30 rounded-full blur-[100px] -translate-y-1/2 translate-x-1/2 pointer-events-none"></div>
+<div class="absolute bottom-0 left-0 w-80 h-80 bg-secondary-fixed/40 rounded-full blur-[80px] translate-y-1/2 -translate-x-1/2 pointer-events-none"></div>
+<div class="max-w-4xl w-full flex flex-col items-center gap-md text-center z-10 relative mt-xl">
+<span class="font-label-md text-label-md text-secondary uppercase tracking-widest [writing-mode:vertical-rl] absolute -left-xl top-0 rotate-180 hidden lg:block opacity-50">CATALOGUE // 2024</span>
+<h1 class="font-display-lg text-display-lg text-on-surface">Explore Trail Run Events</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mt-sm">
+                Discover the world's most challenging and breathtaking trail running events. From coastal paths to alpine ascents.
+            </p>
+<!-- Search Bar -->
+<div class="w-full max-w-2xl mt-lg relative shadow-md rounded-full bg-surface-container-lowest flex items-center pr-2 group transition-shadow hover:shadow-lg focus-within:shadow-xl">
+<span class="material-symbols-outlined absolute left-lg text-on-surface-variant">search</span>
+<input class="w-full bg-transparent py-4 pl-[64px] pr-4 font-body-md text-body-md text-on-surface focus:outline-none rounded-full placeholder:text-on-surface-variant/50" placeholder="Cari event trail run..." type="text"/>
+<button class="bg-primary text-on-primary font-label-md text-label-md px-lg py-sm rounded-full transition-transform hover:scale-105 active:scale-95 shadow-sm">Search</button>
+</div>
+</div>
+</section>
+<!-- Filter & Sort Bar -->
+<section class="w-full px-margin-desktop py-lg bg-surface sticky top-20 z-40 shadow-[0_4px_20px_rgba(0,0,0,0.02)] flex flex-wrap items-center justify-between gap-lg">
+<!-- Filters -->
+<div class="flex items-center gap-sm overflow-x-auto pb-2 md:pb-0 hide-scrollbar w-full md:w-auto">
+<span class="font-label-md text-label-md text-on-surface-variant mr-md hidden md:inline">Filters:</span>
+<button class="flex items-center gap-xs px-md py-2 rounded-full bg-surface-container hover:bg-surface-container-high transition-colors text-on-surface font-label-sm text-label-sm whitespace-nowrap">
+                Location
+                <span class="material-symbols-outlined text-[16px]">expand_more</span>
+</button>
+<button class="flex items-center gap-xs px-md py-2 rounded-full bg-surface-container hover:bg-surface-container-high transition-colors text-on-surface font-label-sm text-label-sm whitespace-nowrap">
+                Date
+                <span class="material-symbols-outlined text-[16px]">expand_more</span>
+</button>
+<button class="flex items-center gap-xs px-md py-2 rounded-full bg-surface-container hover:bg-surface-container-high transition-colors text-on-surface font-label-sm text-label-sm whitespace-nowrap">
+                Distance
+                <span class="material-symbols-outlined text-[16px]">expand_more</span>
+</button>
+<button class="flex items-center gap-xs px-md py-2 rounded-full bg-surface-container hover:bg-surface-container-high transition-colors text-on-surface font-label-sm text-label-sm whitespace-nowrap">
+                Price
+                <span class="material-symbols-outlined text-[16px]">expand_more</span>
+</button>
+</div>
+<!-- Sorting -->
+<div class="flex items-center gap-sm w-full md:w-auto justify-end">
+<span class="font-label-md text-label-md text-on-surface-variant mr-sm">Sort by:</span>
+<div class="relative group cursor-pointer flex items-center gap-xs font-label-md text-label-md text-primary-container">
+                Terbaru
+                <span class="material-symbols-outlined text-[18px]">sort</span>
+<!-- Dropdown pseudo (static design) -->
+<div class="absolute top-full right-0 mt-2 bg-surface-container-lowest shadow-lg rounded-lg flex-col w-48 hidden group-hover:flex z-50">
+<span class="font-label-md text-label-md text-on-surface px-md py-sm hover:bg-surface-container-low transition-colors bg-surface-container-low">Terbaru</span>
+<span class="font-label-md text-label-md text-on-surface-variant px-md py-sm hover:bg-surface-container-low transition-colors">Tanggal Terdekat</span>
+<span class="font-label-md text-label-md text-on-surface-variant px-md py-sm hover:bg-surface-container-low transition-colors">Harga Terendah</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Event Grid -->
+<section class="w-full px-margin-desktop py-xl bg-background flex-grow">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-xl">
+<!-- Card 1 -->
+<article class="flex flex-col bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-xl transition-shadow duration-300 group overflow-hidden relative">
+<!-- Badges -->
+<div class="absolute top-md left-md z-10 flex gap-xs">
+<span class="bg-primary text-on-primary font-label-sm text-label-sm px-3 py-1 rounded-full shadow-md">Open</span>
+<span class="bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm px-3 py-1 rounded-full shadow-md">Ultra</span>
+</div>
+<!-- Image -->
+<div class="w-full aspect-video relative overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A rugged, winding dirt trail cutting through a dense alpine pine forest at dawn. Morning mist rolling over the mountains. The color palette features deep forest greens, earthy browns, and a hint of soft sunrise orange lighting. Professional photography style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHy7cHrw-ZbGLDTS6AogrN0XjCfd1chutfogWk7PpEl5OZVki5Ru-Oyds_joL0vuu_dJR5a06nrThbPqSUY60sEJ-R1inIgQC8HhdrUxjbySW1B_0uz8S7wJXw_SgRVPznwaq3kF7PVyaO4ST7VlBLUn2kOMb_t8tbwd_uPkSqP2HNW1CAb_ykNF-rHbGRJyjECWYHiMNg4ELNbe71PPC5N8TNj22eH2SNx3S00bPwN3PzWSAcpTlgnA"/>
+</div>
+<!-- Content -->
+<div class="flex flex-col p-lg flex-grow">
+<div class="flex justify-between items-start mb-sm">
+<span class="font-label-sm text-label-sm text-tertiary-container uppercase tracking-widest">Oct 12, 2024</span>
+<span class="font-label-md text-label-md text-on-surface-variant">50K / 100K</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-xs line-clamp-2 group-hover:text-primary transition-colors">Alpine Ridge Endurance</h3>
+<div class="flex items-center gap-xs text-on-surface-variant mb-md mt-auto">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+<span class="font-body-md text-body-md">Chamonix, France</span>
+</div>
+<!-- Footer / Price -->
+<div class="flex justify-between items-end pt-md border-t border-outline-variant/30 mt-auto">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Starting from</span>
+<span class="font-headline-md text-headline-md text-primary">$150</span>
+</div>
+<button class="bg-surface text-primary-container font-label-md text-label-md px-md py-sm rounded-full group-hover:bg-primary-container group-hover:text-on-primary transition-colors shadow-sm">Details</button>
+</div>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="flex flex-col bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-xl transition-shadow duration-300 group overflow-hidden relative">
+<div class="absolute top-md left-md z-10 flex gap-xs">
+<span class="bg-primary text-on-primary font-label-sm text-label-sm px-3 py-1 rounded-full shadow-md">Open</span>
+<span class="bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm px-3 py-1 rounded-full shadow-md">Marathon</span>
+</div>
+<div class="w-full aspect-video relative overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A steep, rocky coastal cliffside trail overlooking a churning, deep blue ocean. Bright mid-day sunlight casting sharp shadows. The terrain is a mix of arid dirt and scrub vegetation. Style is vibrant and high-contrast, highlighting the extreme environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7Qu9qcwsLq18DAij5nyiqg_5XnvdLzQfdW-KzJtlALJfOOP554-buJNd67frDmkxDp34IV6Q_iM2pJxj9yLQ5Jj2Y7xJXqz3y9FR_3agsUV-DAbQkqh3n3eA5l_VhbOekxuoJzboDZ0ToOhWSQANr-UnR6Vhv9coe-Iaf8lBPlPQmAlP1wL0N-gGOg_RLEzsBHWddrHGSv42J9ZMt5Me_PlvWjFi8piinfrtaNHJ2_PbcsGzAKc204Q"/>
+</div>
+<div class="flex flex-col p-lg flex-grow">
+<div class="flex justify-between items-start mb-sm">
+<span class="font-label-sm text-label-sm text-tertiary-container uppercase tracking-widest">Nov 04, 2024</span>
+<span class="font-label-md text-label-md text-on-surface-variant">42K</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-xs line-clamp-2 group-hover:text-primary transition-colors">Coastal Cliff Marathon</h3>
+<div class="flex items-center gap-xs text-on-surface-variant mb-md mt-auto">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+<span class="font-body-md text-body-md">Big Sur, CA</span>
+</div>
+<div class="flex justify-between items-end pt-md border-t border-outline-variant/30 mt-auto">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Starting from</span>
+<span class="font-headline-md text-headline-md text-primary">$120</span>
+</div>
+<button class="bg-surface text-primary-container font-label-md text-label-md px-md py-sm rounded-full group-hover:bg-primary-container group-hover:text-on-primary transition-colors shadow-sm">Details</button>
+</div>
+</div>
+</article>
+<!-- Card 3 -->
+<article class="flex flex-col bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-xl transition-shadow duration-300 group overflow-hidden relative opacity-75 grayscale-[0.2]">
+<div class="absolute top-md left-md z-10 flex gap-xs">
+<span class="bg-surface-variant text-on-surface-variant font-label-sm text-label-sm px-3 py-1 rounded-full shadow-md">Full</span>
+<span class="bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm px-3 py-1 rounded-full shadow-md">Half</span>
+</div>
+<div class="w-full aspect-video relative overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A lush, dense tropical rainforest path with giant fern leaves framing the shot. Sunbeams piercing through the dense green canopy. Muddy terrain with exposed roots. Atmospheric, humid, and visually rich in varied shades of green." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjrTigulhYNySfCFbGEROCyCDdM2YdPEL8qCJdnr2BEpRo15DzpIvO-dHXaE7acTJTc3Mz8UjhchXabyScHapuN1CLUYShUta33qciDEOW3qHx9Z7DVWJW9Sy_eCtd9G7sFQBYLR9V0upeSjQQx7dNsYINFesf5YHm0LZGWQcA0avqU-CXnQbepQ8xo4YW2cjy4IXrZpOfg0D-Rpjw4HCPlUNs9LahKQnmQ48xfLBICbzd4anp-wOofw"/>
+</div>
+<div class="flex flex-col p-lg flex-grow">
+<div class="flex justify-between items-start mb-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Dec 15, 2024</span>
+<span class="font-label-md text-label-md text-on-surface-variant">21K</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-xs line-clamp-2">Jungle Canopy Dash</h3>
+<div class="flex items-center gap-xs text-on-surface-variant mb-md mt-auto">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+<span class="font-body-md text-body-md">Bali, Indonesia</span>
+</div>
+<div class="flex justify-between items-end pt-md border-t border-outline-variant/30 mt-auto">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Sold Out</span>
+<span class="font-headline-md text-headline-md text-on-surface-variant">-</span>
+</div>
+<button class="bg-transparent border-[1.5px] border-outline text-on-surface-variant font-label-md text-label-md px-md py-sm rounded-full cursor-not-allowed">Waitlist</button>
+</div>
+</div>
+</article>
+<!-- Card 4 -->
+<article class="flex flex-col bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-xl transition-shadow duration-300 group overflow-hidden relative">
+<div class="absolute top-md left-md z-10 flex gap-xs">
+<span class="bg-primary text-on-primary font-label-sm text-label-sm px-3 py-1 rounded-full shadow-md">Open</span>
+<span class="bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm px-3 py-1 rounded-full shadow-md">Sprint</span>
+</div>
+<div class="w-full aspect-video relative overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A dusty desert trail meandering through towering red rock sandstone formations under a blazing, clear blue sky. High contrast shadows, warm terracotta colors mixed with arid beige ground. Dynamic, wide-angle perspective." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpn_nXtqF9wj2-ZUPkyt7dfnuCom9mOWTQVgnOkU1kNt2T6t9a71QzAhxJgWv2bXYW4IOhs82TNEy-691j27tYRQY0QtpuyWsP2G9mGEzEVMToSN3Ey7n1HFGnDjr9sYLIrB3UeQP-yRDEE7bcorzEv0lgzE_Y30O2wXq3CDpmZB-In1lMYGApY_tJ-1bOydWdJpu1ekRW3L2mmvAzllJnaUIfaYA8A8IC7Ld_pN4WGeVpthAv_sdc1g"/>
+</div>
+<div class="flex flex-col p-lg flex-grow">
+<div class="flex justify-between items-start mb-sm">
+<span class="font-label-sm text-label-sm text-tertiary-container uppercase tracking-widest">Jan 22, 2025</span>
+<span class="font-label-md text-label-md text-on-surface-variant">10K / 20K</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-xs line-clamp-2 group-hover:text-primary transition-colors">Red Rock Canyon Sprint</h3>
+<div class="flex items-center gap-xs text-on-surface-variant mb-md mt-auto">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+<span class="font-body-md text-body-md">Moab, UT</span>
+</div>
+<div class="flex justify-between items-end pt-md border-t border-outline-variant/30 mt-auto">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Starting from</span>
+<span class="font-headline-md text-headline-md text-primary">$85</span>
+</div>
+<button class="bg-surface text-primary-container font-label-md text-label-md px-md py-sm rounded-full group-hover:bg-primary-container group-hover:text-on-primary transition-colors shadow-sm">Details</button>
+</div>
+</div>
+</article>
+<!-- Card 5 -->
+<article class="flex flex-col bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-xl transition-shadow duration-300 group overflow-hidden relative">
+<div class="absolute top-md left-md z-10 flex gap-xs">
+<span class="bg-primary text-on-primary font-label-sm text-label-sm px-3 py-1 rounded-full shadow-md">Open</span>
+<span class="bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm px-3 py-1 rounded-full shadow-md">Stage Race</span>
+</div>
+<div class="w-full aspect-video relative overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A snow-dusted, high-altitude mountain pass with a narrow, rocky trail cut into the side. Dramatic, dark moody clouds above with patches of brilliant sunlight highlighting the jagged peaks. Stark, cold, and epic environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcfuausKOKjMirBxccAzXqi1fMcXigayazwTvTqyXHOC2ILdzhZdu_JKE3rvZCPtlGsDfqoes_DLNw4zXKqF60OV6EWFBcn1qe-252ydTmr2QoYP_AU3fq5Rer5B36RYezKAURkct0yNiZXHYyzfjHYxAeRydejC6vRS57Fn6_TDVyy1CGRRbLERqcLbaxQEThwygwEjfTDmWSk9UuHMF9XvZaTU5e9GFKdwxKCM0Tl3OxOr8jDUZyQA"/>
+</div>
+<div class="flex flex-col p-lg flex-grow">
+<div class="flex justify-between items-start mb-sm">
+<span class="font-label-sm text-label-sm text-tertiary-container uppercase tracking-widest">Mar 10, 2025</span>
+<span class="font-label-md text-label-md text-on-surface-variant">150K (3 Days)</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-xs line-clamp-2 group-hover:text-primary transition-colors">Himalayan Stage Epic</h3>
+<div class="flex items-center gap-xs text-on-surface-variant mb-md mt-auto">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+<span class="font-body-md text-body-md">Nepal</span>
+</div>
+<div class="flex justify-between items-end pt-md border-t border-outline-variant/30 mt-auto">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Starting from</span>
+<span class="font-headline-md text-headline-md text-primary">$800</span>
+</div>
+<button class="bg-surface text-primary-container font-label-md text-label-md px-md py-sm rounded-full group-hover:bg-primary-container group-hover:text-on-primary transition-colors shadow-sm">Details</button>
+</div>
+</div>
+</article>
+<!-- Card 6 -->
+<article class="flex flex-col bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-xl transition-shadow duration-300 group overflow-hidden relative">
+<div class="absolute top-md left-md z-10 flex gap-xs">
+<span class="bg-primary text-on-primary font-label-sm text-label-sm px-3 py-1 rounded-full shadow-md">Open</span>
+<span class="bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm px-3 py-1 rounded-full shadow-md">Night Run</span>
+</div>
+<div class="w-full aspect-video relative overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A dark, moody forest trail illuminated only by the stark beam of a runner's headlamp cutting through thick fog. Eerie, atmospheric, with deep blacks and cool blue-grey tones. Mysterious and intense." src="https://lh3.googleusercontent.com/aida-public/AB6AXuChPg8nkAOB4LAqTPYGeO500RSn_rzdLYlrwBw_78z7z8j_Ms2Fr9wobPsw3Ow8hn54WkNMLn2B6pu_HwPvZm3-nT6ZRd2nkw-7nRKrxhVcu9vT9FXs8sh2ektun4_g3bi3x3JjR06aiPggqEJkCwWNNqjqQXgvWGnObw-irw-tunOHZHrCQXj_sLzl9IsXB86CEp8W2m9vamQJPiF5NMHwqDtO7d3qxttgj-0MwtszCGk2iuQyfIMmUg"/>
+</div>
+<div class="flex flex-col p-lg flex-grow">
+<div class="flex justify-between items-start mb-sm">
+<span class="font-label-sm text-label-sm text-tertiary-container uppercase tracking-widest">Apr 05, 2025</span>
+<span class="font-label-md text-label-md text-on-surface-variant">30K</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-xs line-clamp-2 group-hover:text-primary transition-colors">Midnight Pines Nocturnal</h3>
+<div class="flex items-center gap-xs text-on-surface-variant mb-md mt-auto">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+<span class="font-body-md text-body-md">Black Forest, Germany</span>
+</div>
+<div class="flex justify-between items-end pt-md border-t border-outline-variant/30 mt-auto">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Starting from</span>
+<span class="font-headline-md text-headline-md text-primary">$110</span>
+</div>
+<button class="bg-surface text-primary-container font-label-md text-label-md px-md py-sm rounded-full group-hover:bg-primary-container group-hover:text-on-primary transition-colors shadow-sm">Details</button>
+</div>
+</div>
+</article>
+</div>
+<!-- Pagination / Load More -->
+<div class="w-full flex justify-center mt-xl mb-xl">
+<button class="border-[1.5px] border-primary-container text-primary-container hover:bg-primary-container hover:text-on-primary transition-colors font-label-md text-label-md px-xl py-sm rounded-full">
+                Load More Events
+            </button>
+</div>
+</section>
+</div></main><footer class="w-full bg-surface-container-low pt-xxl pb-xl"><div class="w-full px-margin-desktop"><div class="grid grid-cols-1 md:grid-cols-3 gap-xl mb-xl"><div class="flex flex-col gap-md"><span class="font-headline-md text-headline-md text-primary-container">TRAILHUB</span><p class="font-body-md text-body-md text-on-surface-variant max-w-sm">Nurturing the outdoor community through premium trail running experiences across the globe.</p></div><div class="flex flex-col gap-sm"><span class="font-label-md text-label-md text-on-background uppercase tracking-widest">Platform</span><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary-container" href="#">Event Organizer</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary-container" href="#">Community Forum</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary-container" href="#">Trail Guidelines</a></div><div class="flex flex-col gap-sm"><span class="font-label-md text-label-md text-on-background uppercase tracking-widest">Contact</span><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary-container" href="#">Support</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary-container" href="#">Privacy Policy</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary-container" href="#">Terms of Service</a></div></div><div class="pt-lg border-t border-outline-variant flex justify-between items-center"><p class="font-label-sm text-label-sm text-on-surface-variant">© 2024 TrailHub. Built for the wild.</p><div class="flex gap-md"><span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary-container">share</span><span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary-container">mail</span></div></div></div></footer></body></html>

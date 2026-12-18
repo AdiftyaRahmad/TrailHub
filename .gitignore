@@ -1,0 +1,23 @@
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Laravel (trail-run-web)
+trail-run-web/vendor/
+trail-run-web/node_modules/
+trail-run-web/.env
+trail-run-web/.env.backup
+trail-run-web/.phpunit.result.cache
+trail-run-web/public/hot
+trail-run-web/public/storage
+trail-run-web/storage/*.key
+trail-run-web/storage/logs/*.log
+
+# Flutter (trail_run_mobile)
+trail_run_mobile/.dart_tool/
+trail_run_mobile/.packages
+trail_run_mobile/build/
+trail_run_mobile/.flutter-plugins
+trail_run_mobile/.flutter-plugins-dependencies
